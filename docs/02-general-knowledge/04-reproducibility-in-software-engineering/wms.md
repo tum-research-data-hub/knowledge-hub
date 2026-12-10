@@ -8,6 +8,10 @@ sidebar_position: 4
 
 Workflow Management Systems (WMS) are tools designed to define, run, and monitor complex data-processing pipelines in a structured and reproducible way. They help automate multi-step analyses, manage dependencies between tasks, and ensure that results can be reliably regenerated. WMS are widely used in data science, bioinformatics, and large-scale computing to reduce manual work and human error. They also make it easier to scale analyses from a laptop to clusters or cloud platforms.
 
+:::tip Reuse first
+Before writing a workflow from scratch, check whether a maintained community workflow already covers your analysis. See [Reuse First](/general-knowledge/reuse-first#2-reusing-workflows) for the main registries (nf-core, Snakemake Workflow Catalog, WorkflowHub, Galaxy).
+:::
+
 ## **1. Snakemake** <a href="https://snakemake.readthedocs.io/en/stable/tutorial/basics.html" style={{ verticalAlign: 'middle', display: 'inline-block', marginLeft: '0.4em' }}><img alt="Snakemake Logo" src="https://github.com/snakemake/snakemake-workflow-catalog/blob/main/logo-snake.svg?raw=true" style={{ width: '1.2em', height: 'auto' }} /></a>
 
 Snakemake is a lightweight, Python-based workflow management system that allows users to describe workflows as a set of rules connecting input and output files. It is particularly well suited for research pipelines, data analysis projects, and bioinformatics workflows where file-based dependencies are central.
