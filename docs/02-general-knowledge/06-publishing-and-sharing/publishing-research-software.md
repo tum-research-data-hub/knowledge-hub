@@ -84,7 +84,7 @@ Points to keep in mind:
 * **Check that you are allowed to decide.** The economic rights to software written as part of employment generally lie with the employer, and project contracts with industry partners or funders can contain their own rules. If the software has commercial potential or was developed in a cooperation, talk to TUM ForTe before publishing.
 * **Make the licence machine-readable**: a `LICENSE` file with the unmodified licence text in the top folder of the repository. The [REUSE](https://reuse.software/) specification shows how to label every file.
 
-[choosealicense.com](https://choosealicense.com/) helps with the choice. The TUM handout [Information on Licenses for Published Scientific Data and Software Programs (PDF)](https://mediatum.ub.tum.de/doc/1711141/1711141.pdf) explains the options in detail.
+[choosealicense.com](https://choosealicense.com/) helps with the choice. The TUM handout [Information on Licenses for Published Scientific Data and Software Programs (PDF)](https://mediatum.ub.tum.de/doc/1711141/1711141.pdf) explains the options in detail; see also [Licences for Data and Software](/general-knowledge/legal-aspects#4-licences-for-data-and-software) on the Legal Aspects page.
 
 ## **5\. Where to Publish**
 

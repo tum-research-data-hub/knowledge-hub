@@ -10,7 +10,7 @@ An assembled genome is a long string of letters. **Annotation** turns it into so
 This guide helps you choose an approach, check the result, and document it so that others can reproduce and compare it. It follows on from the [De Novo Sequence Analysis](/domain-knowledge/bioinformatics/use-cases/de-novo-analysis) use case.
 
 :::tip Reuse first
-Check whether a maintained annotation of your genome already exists (Ensembl, RefSeq, a community database for your organism) before producing a new one, and state exactly which release you use. If you do annotate, prefer an established pipeline over a custom chain of tools.
+Check whether a maintained annotation of your genome already exists (Ensembl, RefSeq, a community database for your organism) before producing a new one, and state exactly which release you use. If you do annotate, prefer an established pipeline over a custom chain of tools. See [Reuse First](/general-knowledge/reuse-first).
 :::
 
 ## **1\. Structural vs. Functional Annotation**
@@ -149,7 +149,7 @@ Functional annotation is a lookup against reference databases. The result theref
 * the container image or environment file used (see [Containers](/general-knowledge/containers))
 * the evidence data (accessions of RNA-seq runs and protein sets)
 
-Workflow managers write most of this automatically ([Workflow Management Systems](/general-knowledge/wms)). Download databases once to a shared, read-only location (they often take tens of gigabytes, and compute nodes usually have no internet access) and never update them in the middle of a project. When comparing several genomes, annotate all of them with the same tool and database versions. Mind the licences of tools and databases if you want to share your workflow.
+Workflow managers write most of this automatically ([Workflow Management Systems](/general-knowledge/wms)). Download databases once to a shared, read-only location (they often take tens of gigabytes, and compute nodes usually have no internet access) and never update them in the middle of a project. When comparing several genomes, annotate all of them with the same tool and database versions. Mind the licences of tools and databases if you want to share your workflow; see [Legal Aspects in Bioinformatics](/domain-knowledge/bioinformatics/legal-aspects#6-licences-of-databases-and-tools).
 
 ## **5\. Output Formats**
 

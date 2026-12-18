@@ -10,6 +10,8 @@ Bioinformatics resources fall into two groups that are easy to confuse:
 - **Deposition archives** accept *your* data, assign stable accession numbers, and preserve the data long-term. Journals and funders expect raw data to be deposited here.
 - **Knowledge bases and reference resources** integrate, curate, and re-annotate data from many sources. You use them for analysis, but you do not normally submit your own experiment to them.
 
+Before generating new data, check whether suitable data already exists: see [Reuse First](/general-knowledge/reuse-first).
+
 ## **Where Do I Submit?**
 
 | I have ... | Submit to | Notes |
@@ -17,7 +19,7 @@ Bioinformatics resources fall into two groups that are easy to confuse:
 | Raw sequencing reads (any organism, non-human or fully consented open data) | [ENA](https://www.ebi.ac.uk/ena/browser/) (or SRA / DDBJ) | The three INSDC archives mirror each other, so submit only once. ENA is the European entry point. |
 | Genome or transcriptome assemblies, annotated sequences | ENA (or GenBank / DDBJ) | Register a project and samples first, then submit the assembly and its annotation. |
 | Functional genomics experiments (RNA-seq, ChIP-seq, methylation, arrays) with processed data | [GEO](https://www.ncbi.nlm.nih.gov/geo/) or [ArrayExpress in BioStudies](https://www.ebi.ac.uk/biostudies/arrayexpress) | Both store processed data (e.g. count matrices) together with the experimental design; raw reads are brokered to SRA or ENA. |
-| Human data that can identify individuals (genomes, exomes, clinical phenotypes) | [EGA](https://ega-archive.org/); in Germany the [GHGA](https://www.ghga.de/) national node | Controlled access: a Data Access Committee decides on requests. Never submit such data to open archives. |
+| Human data that can identify individuals (genomes, exomes, clinical phenotypes) | [EGA](https://ega-archive.org/); in Germany the [GHGA](https://www.ghga.de/) national node | Controlled access: a Data Access Committee decides on requests. Never submit such data to open archives. See [Legal Aspects in Bioinformatics](/domain-knowledge/bioinformatics/legal-aspects). |
 | Genetic variants (VCF), non-human or aggregated | [European Variation Archive (EVA)](https://www.ebi.ac.uk/eva/) | |
 | Mass spectrometry proteomics | [PRIDE](https://www.ebi.ac.uk/pride/) (ProteomeXchange) | |
 | Metabolomics | [MetaboLights](https://www.ebi.ac.uk/metabolights/) | |

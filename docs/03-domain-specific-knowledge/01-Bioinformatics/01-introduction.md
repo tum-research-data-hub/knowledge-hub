@@ -178,8 +178,10 @@ TUM offers comprehensive bioinformatics education:
 If you're new to bioinformatics at TUM:
 
 1. **Explore our resources** - Check out the [Data Types](/domain-knowledge/bioinformatics/bio-data-types) and [Use Cases](/domain-knowledge/bioinformatics/use-cases/reference-based-analysis)
-2. **Access infrastructure** - Apply for computing resources at [LRZ](https://www.lrz.de/)
-3. **Get support** - Contact [researchdata@tum.de](mailto:researchdata@tum.de) for data management guidance
+2. **Reuse first** - Before sequencing or scripting, look for existing data in the public [Repositories](/domain-knowledge/bioinformatics/bio-repo) and for community workflows such as nf-core; see [Reuse First](/general-knowledge/reuse-first)
+3. **Check the rules** - Human data, material from abroad and GMOs come with obligations; see [Legal Aspects in Bioinformatics](/domain-knowledge/bioinformatics/legal-aspects) and [Data & Research Ethics](/general-knowledge/ethics)
+4. **Access infrastructure** - Apply for computing resources at [LRZ](https://www.lrz.de/)
+5. **Get support** - Contact [researchdata@tum.de](mailto:researchdata@tum.de) for data management guidance
 
 ## **Collaboration Opportunities**
 

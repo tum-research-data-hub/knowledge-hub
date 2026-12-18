@@ -26,7 +26,9 @@ Research data can be published as stand-alone datasets, alongside a paper, or wi
 
 **[Zenodo](https://zenodo.org/)** is a general-purpose open repository hosted by CERN, open to all research disciplines. It offers free DOI assignment, versioning, GitHub integration, and flexible licensing. Zenodo is ideal for sharing data openly with the global community, especially when no discipline-specific repository exists or when collaborating across institutions.
 
-Legal aspects (data protection, licensing) should be considered before any publication.
+**[Hugging Face](https://huggingface.co/)** is a platform for sharing and discovering AI and machine learning resources. Its Hub supports hosting and versioning of AI model weights, model architectures, datasets, and related code. It is particularly suitable for publishing and sharing trained models with the AI community, enabling reproducibility, collaboration, and reuse. Use Hugging Face when you want to make AI models and their associated resources accessible to other researchers and developers.
+
+Legal aspects (data protection, licensing) should be considered before any publication; see [Legal Aspects](/general-knowledge/legal-aspects).
 
 **Further information:**
 - [TUM Research Data Hub — Publish & Share Data](https://web.tum.de/en/researchdata/support-information/publish-share-data/)
@@ -36,7 +38,7 @@ Legal aspects (data protection, licensing) should be considered before any publi
 
 ## Finding & Reusing Data
 
-Before collecting new data, check whether suitable datasets already exist. Key discovery tools include:
+Before collecting new data, check whether suitable datasets already exist. The [**Reuse First**](/general-knowledge/reuse-first) page explains how to assess and cite existing data, where to find community workflows, and how to deal with common reuse problems. Key discovery tools include:
 
 - **Search engines:** [DataCite Commons](https://commons.datacite.org/), [BASE](https://www.base-search.net/), [OpenAIRE Explore](https://explore.openaire.eu/)
 - **Discipline-specific repositories:** Use re3data to find repositories in your field
