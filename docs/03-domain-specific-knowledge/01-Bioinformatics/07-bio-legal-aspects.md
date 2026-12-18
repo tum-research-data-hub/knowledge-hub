@@ -55,6 +55,7 @@ Whether sequence data itself falls under benefit-sharing was disputed for years.
 ## **4\. Genetic Engineering and Biosafety**
 
 Work with genetically modified organisms is regulated by the German **Genetic Engineering Act (GenTG)**. It takes place in registered facilities of safety levels S1 to S4 under a project leader and a biosafety officer, and it is subject to record-keeping obligations. For data management this means: construct maps, sequences of modified strains, and risk assessments are part of the legally required records and must be retained, typically longer than the usual ten years for research data. Your institute's biosafety officer is the contact.
+At the TUM, information and guidance on Genetic Engineering is available by the Hochschulreferat 6 on their website on [Genetic Engineering at the TUM](https://www.hr6.tum.de/en/hr6/genetic-engineering/).
 
 ## **5\. Biosecurity and Dual Use**
 
