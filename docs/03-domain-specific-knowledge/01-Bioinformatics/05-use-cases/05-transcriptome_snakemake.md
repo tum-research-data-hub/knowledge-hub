@@ -1,5 +1,6 @@
 ---
 title: Snakemake Transcriptomic Analysis
+authors: [Ata Jadid Ahari, Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/use-cases/transcriptomic-analysis-snakemake
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Chemistry & Materials Repositories
+authors: [Frederik Dröst]
 slug: /domain-knowledge/chemistry-materials/repositories
 ---
 

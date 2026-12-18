@@ -1,5 +1,6 @@
 ---
 title: Operating Systems & Shells
+authors: [David Koch]
 slug: /general-knowledge/os
 sidebar_position: 1
 ---

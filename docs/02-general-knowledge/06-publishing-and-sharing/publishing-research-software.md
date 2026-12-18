@@ -1,5 +1,6 @@
 ---
 title: Publishing Research Software
+authors: [Frederik Dröst]
 slug: /general-knowledge/publishing-research-software
 sidebar_position: 2
 ---

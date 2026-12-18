@@ -1,5 +1,6 @@
 ---
 title: Medical Image Analysis
+authors: [Frederik Dröst]
 slug: /domain-knowledge/medical-clinical/use-cases/medical-image-analysis
 ---
 

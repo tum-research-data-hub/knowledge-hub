@@ -1,5 +1,6 @@
 ---
 title: Programming Languages
+authors: [Xin Wang, David Koch]
 slug: /general-knowledge/tools/programming-languages
 ---
 

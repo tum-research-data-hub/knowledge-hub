@@ -1,5 +1,6 @@
 ---
 title: Land Cover Classification from Satellite Imagery
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/use-cases/land-cover-classification
 ---
 

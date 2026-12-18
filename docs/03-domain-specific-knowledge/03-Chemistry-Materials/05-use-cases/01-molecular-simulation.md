@@ -1,5 +1,6 @@
 ---
 title: Molecular Dynamics Simulation
+authors: [Frederik Dröst]
 slug: /domain-knowledge/chemistry-materials/use-cases/molecular-simulation
 ---
 

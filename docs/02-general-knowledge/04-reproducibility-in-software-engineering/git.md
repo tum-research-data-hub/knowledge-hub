@@ -1,5 +1,6 @@
 ---
 title: Git & Version Control
+authors: [Frederik Dröst]
 slug: /general-knowledge/git
 sidebar_position: 2
 ---

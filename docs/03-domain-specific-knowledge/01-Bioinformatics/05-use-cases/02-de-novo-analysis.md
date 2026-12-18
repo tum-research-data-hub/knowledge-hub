@@ -1,5 +1,6 @@
 ---
 title: De Novo Sequence Analysis
+authors: [Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/use-cases/de-novo-analysis
 ---
 

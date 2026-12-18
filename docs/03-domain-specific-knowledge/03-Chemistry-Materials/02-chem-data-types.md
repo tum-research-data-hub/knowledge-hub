@@ -1,5 +1,6 @@
 ---
 title: Chemistry & Materials Data Types & Formats
+authors: [Frederik Dröst]
 slug: /domain-knowledge/chemistry-materials/data-types
 ---
 

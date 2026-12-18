@@ -1,5 +1,6 @@
 ---
 title: Introduction to Simulation & Modeling
+authors: [Frederik Dröst]
 slug: /domain-knowledge/simulation-modeling/introduction
 ---
 

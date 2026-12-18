@@ -1,5 +1,6 @@
 ---
 title: Geospatial Repositories & Data Sources
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/repositories
 ---
 

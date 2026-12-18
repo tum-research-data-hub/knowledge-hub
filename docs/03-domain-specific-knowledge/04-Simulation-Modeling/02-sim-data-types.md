@@ -1,5 +1,6 @@
 ---
 title: Simulation & Modeling Data Types & Formats
+authors: [Frederik Dröst]
 slug: /domain-knowledge/simulation-modeling/data-types
 ---
 

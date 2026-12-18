@@ -1,6 +1,7 @@
 ---
  title: Repositories 
  slug: /domain-knowledge/bioinformatics/bio-repo
+ authors: [Frederik Dröst, Gihanna Galindez]
 ---
 
 # **Bioinformatics Repositories**

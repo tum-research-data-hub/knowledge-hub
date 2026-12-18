@@ -1,5 +1,6 @@
 ---
 title: Spatial Vector Analysis and Geoprocessing
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/use-cases/spatial-vector-analysis
 ---
 

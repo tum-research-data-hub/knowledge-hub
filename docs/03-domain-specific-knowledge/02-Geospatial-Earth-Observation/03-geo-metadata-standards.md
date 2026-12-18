@@ -1,5 +1,6 @@
 ---
 title: Geospatial Metadata & Standards
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/metadata-standards
 ---
 

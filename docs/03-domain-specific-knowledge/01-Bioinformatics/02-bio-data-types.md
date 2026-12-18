@@ -1,6 +1,7 @@
 ---
  title: Data Types 
  slug: /domain-knowledge/bioinformatics/bio-data-types
+ authors: [Xin Wang, Frederik Dröst, Gihanna Galindez, David Koch]
 ---
 
 # **Common Bioinformatics Data Types and Formats**

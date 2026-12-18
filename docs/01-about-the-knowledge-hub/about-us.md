@@ -1,5 +1,6 @@
 ---
 title: About Us
+authors: [Xin Wang]
 slug: /about-the-hub/about-us
 ---
 

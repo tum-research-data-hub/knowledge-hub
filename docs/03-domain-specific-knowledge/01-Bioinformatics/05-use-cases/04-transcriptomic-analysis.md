@@ -1,5 +1,6 @@
 ---
 title: Transcriptomic Analysis
+authors: [Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/use-cases/transcriptomic-analysis
 ---
 

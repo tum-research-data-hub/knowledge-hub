@@ -1,5 +1,6 @@
 ---
 title: Testing & Continuous Integration
+authors: [Frederik Dröst]
 slug: /general-knowledge/testing-ci
 sidebar_position: 5
 ---

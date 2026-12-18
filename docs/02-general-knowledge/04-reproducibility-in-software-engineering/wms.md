@@ -1,5 +1,6 @@
 ---
 title: Workflow Management Systems
+authors: [Ata Jadid Ahari, Frederik Dröst]
 slug: /general-knowledge/wms
 sidebar_position: 4
 ---

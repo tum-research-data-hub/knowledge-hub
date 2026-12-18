@@ -1,5 +1,6 @@
 ---
 title: Metadata
+authors: [Xin Wang, Frederik Dröst]
 slug: /general-knowledge/metadata
 sidebar_position: 3
 ---
