@@ -1,5 +1,6 @@
 ---
 title: High Energy Physics Data Types & Formats
+authors: [David Koch]
 slug: /domain-knowledge/high-energy-physics/data-types
 ---
 

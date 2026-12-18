@@ -1,5 +1,6 @@
 ---
 title: Computational Fluid Dynamics (CFD) Simulation
+authors: [Frederik Dröst]
 slug: /domain-knowledge/simulation-modeling/use-cases/cfd-simulation
 ---
 

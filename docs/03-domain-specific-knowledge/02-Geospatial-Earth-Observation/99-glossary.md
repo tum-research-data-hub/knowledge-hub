@@ -1,5 +1,6 @@
 ---
 title: Glossary
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/glossary
 ---
 

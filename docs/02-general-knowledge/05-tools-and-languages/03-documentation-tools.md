@@ -1,5 +1,6 @@
 ---
 title: Documentation & Annotation Tools
+authors: [Frederik Dröst]
 slug: /general-knowledge/tools/documentation-tools
 ---
 

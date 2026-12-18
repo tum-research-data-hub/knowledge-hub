@@ -1,5 +1,6 @@
 ---
 title: Medical & Clinical Data Types & Formats
+authors: [Frederik Dröst]
 slug: /domain-knowledge/medical-clinical/data-types
 ---
 

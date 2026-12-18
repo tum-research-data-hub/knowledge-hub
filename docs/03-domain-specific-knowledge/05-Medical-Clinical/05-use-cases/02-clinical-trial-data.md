@@ -1,5 +1,6 @@
 ---
 title: Clinical Trial Data Management
+authors: [Frederik Dröst]
 slug: /domain-knowledge/medical-clinical/use-cases/clinical-trial-data
 ---
 

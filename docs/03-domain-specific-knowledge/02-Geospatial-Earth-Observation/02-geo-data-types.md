@@ -1,5 +1,6 @@
 ---
 title: Geospatial Data Types & Formats
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/data-types
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Computing Infrastructure
+authors: [Frederik Dröst]
 slug: /general-knowledge/infrastructure
 sidebar_position: 2
 ---

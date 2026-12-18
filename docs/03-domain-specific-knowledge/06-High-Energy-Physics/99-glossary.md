@@ -1,5 +1,6 @@
 ---
 title: Glossary
+authors: [David Koch]
 slug: /domain-knowledge/high-energy-physics/glossary
 ---
 

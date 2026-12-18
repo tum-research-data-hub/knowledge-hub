@@ -1,5 +1,6 @@
 ---
 title: Introduction to Bioinformatics
+authors: [Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/introduction
 ---
 

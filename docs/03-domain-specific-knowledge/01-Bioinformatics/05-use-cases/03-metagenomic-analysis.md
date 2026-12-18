@@ -1,5 +1,6 @@
 ---
 title: Metagenomic Analysis
+authors: [Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/use-cases/metagenomic-analysis
 ---
 

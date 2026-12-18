@@ -1,5 +1,6 @@
 ---
 title: High Energy Physics Repositories
+authors: [David Koch]
 slug: /domain-knowledge/high-energy-physics/repositories
 ---
 

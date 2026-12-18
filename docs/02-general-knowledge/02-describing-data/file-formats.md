@@ -1,5 +1,6 @@
 ---
 title: File formats
+authors: [David Koch, Frederik Dröst]
 slug: /general-knowledge/file-formats
 sidebar_position: 2
 ---

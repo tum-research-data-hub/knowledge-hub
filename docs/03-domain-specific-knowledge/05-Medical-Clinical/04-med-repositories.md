@@ -1,5 +1,6 @@
 ---
 title: Medical & Clinical Repositories
+authors: [Frederik Dröst]
 slug: /domain-knowledge/medical-clinical/repositories
 ---
 

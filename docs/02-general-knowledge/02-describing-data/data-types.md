@@ -1,5 +1,6 @@
 ---
 title: Data Types
+authors: [Xin Wang, Frederik Dröst]
 slug: /general-knowledge/data-types
 sidebar_position: 1
 ---

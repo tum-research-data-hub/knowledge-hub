@@ -1,5 +1,6 @@
 ---
 title: Medical & Clinical Metadata & Standards
+authors: [Frederik Dröst]
 slug: /domain-knowledge/medical-clinical/metadata-standards
 ---
 

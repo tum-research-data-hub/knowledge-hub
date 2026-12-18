@@ -1,5 +1,6 @@
 ---
 title: Gene & Genome Annotation
+authors: [Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/gene-annotation
 ---
 

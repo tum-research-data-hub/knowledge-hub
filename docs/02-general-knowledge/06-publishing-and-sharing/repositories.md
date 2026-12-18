@@ -1,5 +1,6 @@
 ---
 title: Repository Collections
+authors: [Frederik Dröst, Gihanna Galindez, Xin Wang]
 slug: /general-knowledge/repo
 sidebar_position: 1
 ---

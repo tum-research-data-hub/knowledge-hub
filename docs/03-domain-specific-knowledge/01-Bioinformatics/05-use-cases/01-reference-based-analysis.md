@@ -1,5 +1,6 @@
 ---
 title: Reference-Based Sequence Analysis
+authors: [Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/use-cases/reference-based-analysis
 ---
 

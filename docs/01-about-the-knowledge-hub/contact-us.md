@@ -1,5 +1,6 @@
 ---
 title: Contact Us
+authors: [Frederik Dröst, Xin Wang]
 slug: /about-the-hub/contact-us
 ---
 

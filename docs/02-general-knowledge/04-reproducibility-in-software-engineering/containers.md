@@ -1,5 +1,6 @@
 ---
 title: Containers
+authors: [Frederik Dröst]
 slug: /general-knowledge/containers
 sidebar_position: 3
 ---

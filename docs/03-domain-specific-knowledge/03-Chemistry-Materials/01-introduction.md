@@ -1,5 +1,6 @@
 ---
 title: Introduction to Chemistry & Materials Science
+authors: [Frederik Dröst]
 slug: /domain-knowledge/chemistry-materials/introduction
 ---
 

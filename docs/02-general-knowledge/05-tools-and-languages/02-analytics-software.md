@@ -1,5 +1,6 @@
 ---
 title: Analytics & Visualization Software
+authors: [Frederik Dröst]
 slug: /general-knowledge/tools/analytics-software
 ---
 

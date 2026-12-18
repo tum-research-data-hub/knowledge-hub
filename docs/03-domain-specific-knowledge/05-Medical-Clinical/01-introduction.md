@@ -1,5 +1,6 @@
 ---
 title: Introduction to Medical & Clinical Data
+authors: [Frederik Dröst]
 slug: /domain-knowledge/medical-clinical/introduction
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Spectroscopic Data Analysis
+authors: [Frederik Dröst]
 slug: /domain-knowledge/chemistry-materials/use-cases/spectroscopic-analysis
 ---
 

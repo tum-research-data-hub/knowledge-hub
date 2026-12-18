@@ -1,5 +1,6 @@
 ---
 title: Metadata and Ontologies
+authors: [Xin Wang, Frederik Dröst]
 slug: /domain-knowledge/bioinformatics/bio-metadata-ontologies
 ---
 

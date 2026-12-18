@@ -1,5 +1,6 @@
 ---
 title: Chemistry & Materials Metadata & Standards
+authors: [Frederik Dröst]
 slug: /domain-knowledge/chemistry-materials/metadata-standards
 ---
 

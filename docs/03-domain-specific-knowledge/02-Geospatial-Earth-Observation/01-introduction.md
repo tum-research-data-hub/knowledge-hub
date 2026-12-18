@@ -1,5 +1,6 @@
 ---
 title: Introduction to Geospatial & Earth Observation
+authors: [Frederik Dröst]
 slug: /domain-knowledge/geospatial/introduction
 ---
 

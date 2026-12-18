@@ -1,5 +1,6 @@
 ---
 title: Simulation & Modeling Repositories
+authors: [Frederik Dröst]
 slug: /domain-knowledge/simulation-modeling/repositories
 ---
 

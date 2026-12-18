@@ -1,5 +1,6 @@
 ---
 title: Simulation & Modeling Metadata & Standards
+authors: [Frederik Dröst]
 slug: /domain-knowledge/simulation-modeling/metadata-standards
 ---
 
